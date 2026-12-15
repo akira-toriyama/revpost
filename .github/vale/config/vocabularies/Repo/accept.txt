@@ -1,0 +1,8 @@
+# Words this repository uses that Vale does not know, one per line.
+diagnostic's
+misattributes
+outdates
+rdformat
+rdjson
+rdjsonl
+reviewdog
